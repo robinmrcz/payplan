@@ -1,4 +1,5 @@
 # PayPlan
+https://payplan-blond.vercel.app
 
 Interaktiver Prototyp zur Liquiditäts- und Zahlungsplanung für die Westbogen Maschinenbau GmbH. PayPlan soll vier Zahlläufe vom 11. bis 22. Januar 2027 planen und die Auswirkungen manueller Entscheidungen sowie geänderter Szenarien nachvollziehbar machen.
 
